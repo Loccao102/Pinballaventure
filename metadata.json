@@ -1,0 +1,6 @@
+{
+  "name": "Lò Rèn Playable",
+  "description": "Bộ khung lõi dùng chung kiểu YouTube Playables cùng 3 bản chơi thử: Pinball Đánh Boss, Cỗ Máy Balo Pinball và Balo Nối Mạch Thủ Thành.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
